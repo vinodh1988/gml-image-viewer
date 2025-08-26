@@ -1,0 +1,4 @@
+module ImageViewer
+typeinfo appImageViewer.qmltypes
+prefer :/qt/qml/ImageViewer/
+

@@ -1,0 +1,70 @@
+[
+    {
+        "classes": [
+            {
+                "className": "FileHandler",
+                "lineNumber": 8,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "folderPath",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 1,
+                        "name": "loadFolder",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 2,
+                        "name": "nextImage",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 3,
+                        "name": "prevImage",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "name": "currentImage",
+                        "notify": "currentImageChanged",
+                        "read": "currentImage",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false
+                    }
+                ],
+                "qualifiedClassName": "FileHandler",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "currentImageChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "filehandler.h",
+        "outputRevision": 69
+    }
+]

@@ -1,0 +1,15 @@
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_qmltyperegistration.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/all_qmltyperegistrations.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_copy_qml.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_copy_res.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/all_aotstats.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_qmlimportscan.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_autogen_timestamp_deps.dir
+D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CMakeFiles/appImageViewer_autogen.dir

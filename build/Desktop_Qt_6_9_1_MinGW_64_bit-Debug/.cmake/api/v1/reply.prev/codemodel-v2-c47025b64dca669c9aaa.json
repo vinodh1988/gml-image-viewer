@@ -1,0 +1,133 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-dbbb225694a00357c5e9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ImageViewer",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-9326a912f9d66255f57e.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-da67c6ab6c49f8ca4006.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer-Debug-94d53a9e1f3b076b4d1a.json",
+					"name" : "appImageViewer",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_autogen-Debug-c8d04ca049ea9ab6ec44.json",
+					"name" : "appImageViewer_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_autogen_timestamp_deps-Debug-ce36c1e3b4e1ffc4f452.json",
+					"name" : "appImageViewer_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_copy_qml-Debug-6929542ee65085968876.json",
+					"name" : "appImageViewer_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_copy_res-Debug-70e6e1c7e9c9684dc259.json",
+					"name" : "appImageViewer_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_qmlimportscan-Debug-053001d33100443ca096.json",
+					"name" : "appImageViewer_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appImageViewer_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appImageViewer_qmltyperegistration-Debug-ab03f688a210c6601ae5.json",
+					"name" : "appImageViewer_qmltyperegistration",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qml/ImageViewer/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/qml/ImageViewer"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
